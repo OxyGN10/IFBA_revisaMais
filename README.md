@@ -1,8 +1,8 @@
 # Projeto Revisa+
-Instituto Federal de Educação, Ciência e Tecnologia da Bahia - Campus Camaçari
-Curso Superior em Computação - Inteligência Artificial
-Profa. Ecatarine Ivi Freitas
-Discentes:
+Instituto Federal de Educação, Ciência e Tecnologia da Bahia - Campus Camaçari<br>
+Curso Superior em Computação - Inteligência Artificial<br>
+Profa. Ecatarine Ivi Freitas<br>
+Discentes:<br>
 + Felipe Eugênio;
 + Raika Amorim;
 + Flavia Uchoa.
