@@ -1,0 +1,20 @@
+{
+  "name": "ifba_revisamais",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OxyGN10/IFBA_revisaMais.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OxyGN10/IFBA_revisaMais/issues"
+  },
+  "homepage": "https://github.com/OxyGN10/IFBA_revisaMais#readme"
+}
